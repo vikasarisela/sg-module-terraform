@@ -16,10 +16,6 @@ variable "sg_tags" {
   default = {}
 }
 
-variable "sg_description" {
-  type = string
- 
-}
 
 variable "vpc_id" {
   type = string
